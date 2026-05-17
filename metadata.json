@@ -1,0 +1,8 @@
+{
+  "name": "Ramanujganj Mart",
+  "description": "Premium Local E-commerce Platform for Ramanujganj, Chhattisgarh",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
